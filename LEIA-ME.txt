@@ -1,0 +1,24 @@
+# Loja Escola da Bahia
+
+Site em português, adaptável para celular e computador, com identidade visual preta e dourada.
+
+## Personalizar os benefícios
+1. Abra o arquivo `products.js`.
+2. Altere os nomes e as descrições dos benefícios.
+3. Em `robloxUrl`, cole o endereço oficial do produto ou passe dentro do Roblox.
+4. Em `communityUrl`, você pode colocar o endereço do grupo ou da comunidade.
+
+Enquanto o endereço oficial não for configurado, o botão mostrará **INDISPONÍVEL NO MOMENTO**.
+
+## Publicar gratuitamente pelo GitHub Pages
+1. Crie uma conta em https://github.com/.
+2. Crie um repositório público, por exemplo `loja-escola-da-bahia`.
+3. Envie os arquivos `index.html`, `style.css`, `products.js` e `app.js` para a página principal do repositório.
+4. Abra **Configurações → Pages**.
+5. Em **Build and deployment**, escolha **Deploy from a branch**, selecione `main` e `/ (root)` e salve.
+6. Aguarde a publicação e abra o endereço fornecido pelo GitHub Pages.
+
+## Importante
+Este projeto é uma vitrine informativa. Para benefícios digitais do Roblox, use os meios oficiais de compra e entrega da plataforma e siga os Termos e políticas aplicáveis. Nunca peça nem armazene senhas dos jogadores.
+
+Um painel administrativo real exige servidor, autenticação segura e controle de acesso. Não é seguro simular um painel administrativo apenas com arquivos públicos de HTML e JavaScript.
