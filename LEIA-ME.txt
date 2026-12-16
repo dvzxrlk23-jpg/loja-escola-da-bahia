@@ -1,24 +1,24 @@
-# Loja Escola da Bahia
+LOJA ESCOLA DA BAHIA — PROJETO EM PORTUGUÊS DO BRASIL
 
-Site em português, adaptável para celular e computador, com identidade visual preta e dourada.
+Arquivos:
+- index.html: estrutura e textos da página.
+- estilo.css: aparência preta e dourada.
+- funcionalidades.js: seletor de moedas, cálculo de preço e botão de copiar PIX.
 
-## Personalizar os benefícios
-1. Abra o arquivo `products.js`.
-2. Altere os nomes e as descrições dos benefícios.
-3. Em `robloxUrl`, cole o endereço oficial do produto ou passe dentro do Roblox.
-4. Em `communityUrl`, você pode colocar o endereço do grupo ou da comunidade.
+Funcionamento:
+- Quantidade de 1 a 150 moedas.
+- Cada moeda custa R$ 1,00.
+- O valor total é atualizado automaticamente.
+- A chave PIX informada aparece com botão para copiar.
+- “Já fiz o PIX” mostra uma mensagem de aguardando conferência.
 
-Enquanto o endereço oficial não for configurado, o botão mostrará **INDISPONÍVEL NO MOMENTO**.
+Atenção:
+- A chave PIX fica pública no site. Publique apenas se aceitar que visitantes a vejam.
+- O botão “Já fiz o PIX” não confirma recebimento, não envia notificação e não grava pedidos em servidor; a mensagem aparece somente no aparelho do visitante.
+- O preço pode ser alterado no arquivo funcionalidades.js, na variável PRECO_POR_MOEDA.
 
-## Publicar gratuitamente pelo GitHub Pages
-1. Crie uma conta em https://github.com/.
-2. Crie um repositório público, por exemplo `loja-escola-da-bahia`.
-3. Envie os arquivos `index.html`, `style.css`, `products.js` e `app.js` para a página principal do repositório.
-4. Abra **Configurações → Pages**.
-5. Em **Build and deployment**, escolha **Deploy from a branch**, selecione `main` e `/ (root)` e salve.
-6. Aguarde a publicação e abra o endereço fornecido pelo GitHub Pages.
-
-## Importante
-Este projeto é uma vitrine informativa. Para benefícios digitais do Roblox, use os meios oficiais de compra e entrega da plataforma e siga os Termos e políticas aplicáveis. Nunca peça nem armazene senhas dos jogadores.
-
-Um painel administrativo real exige servidor, autenticação segura e controle de acesso. Não é seguro simular um painel administrativo apenas com arquivos públicos de HTML e JavaScript.
+Para publicar:
+1. Extraia este ZIP.
+2. Envie os três arquivos principais (index.html, estilo.css e funcionalidades.js) ao repositório GitHub, substituindo os anteriores.
+3. Confirme em “Commit changes”.
+4. Aguarde alguns minutos e abra o endereço do GitHub Pages.

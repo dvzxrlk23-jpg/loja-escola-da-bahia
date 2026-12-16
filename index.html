@@ -1,58 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <title>Loja Escola da Bahia</title>
-  <meta name="description" content="Loja oficial de benefícios da experiência Escola da Bahia no Roblox.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>Loja Escola da Bahia</title><link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="crown">♛</span><span>ESCOLA DA BAHIA <b>LOJA</b></span></a>
-    <nav><a href="#beneficios">Benefícios</a><a href="#como-funciona">Como funciona</a><a href="#ajuda">Ajuda</a></nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="eyebrow">UNIVERSO ESCOLA DA BAHIA • ROBLOX</div>
-      <h1>SUA PRÓXIMA<br><em>CONQUISTA</em> COMEÇA AQUI.</h1>
-      <p>Descubra benefícios, vantagens e experiências especiais para aproveitar ainda mais sua jornada na Escola da Bahia.</p>
-      <a class="button gold" href="#beneficios">EXPLORAR BENEFÍCIOS <span>↘</span></a>
-      <div class="hero-mark" aria-hidden="true">EB</div>
-    </section>
-
-    <section class="section" id="beneficios">
-      <div class="section-heading">
-        <div><div class="eyebrow">ESCOLHA SUA EXPERIÊNCIA</div><h2>Nossos benefícios</h2></div>
-        <p>Escolha um benefício para ver os detalhes e acessar a página oficial de compra no Roblox.</p>
-      </div>
-      <div id="products" class="product-grid" aria-live="polite"></div>
-    </section>
-
-    <section class="how section" id="como-funciona">
-      <div class="eyebrow">SIMPLES E SEGURO</div>
-      <h2>Como funciona</h2>
-      <div class="steps">
-        <article><span>01</span><h3>Escolha</h3><p>Confira os benefícios disponíveis e escolha o que combina com você.</p></article>
-        <article><span>02</span><h3>Compre pelo Roblox</h3><p>Finalize a compra na página oficial do Roblox, usando os meios disponibilizados pela plataforma.</p></article>
-        <article><span>03</span><h3>Aproveite</h3><p>Entre na experiência e confira as instruções de ativação do benefício.</p></article>
-      </div>
-    </section>
-
-    <section class="help section" id="ajuda">
-      <div><div class="eyebrow">PRECISA DE AJUDA?</div><h2>Estamos aqui para ajudar.</h2><p>Entre em contato pelo canal oficial da comunidade para tirar dúvidas sobre os benefícios e o jogo.</p></div>
-      <a class="button outline" id="community-link" href="#" target="_blank" rel="noopener">ACESSAR A COMUNIDADE ↗</a>
-    </section>
-  </main>
-
-  <footer>
-    <div class="brand"><span class="crown">♛</span><span>ESCOLA DA BAHIA <b>LOJA</b></span></div>
-    <p>Esta é uma página independente. Roblox é uma marca da Roblox Corporation. Esta página não é afiliada, patrocinada ou aprovada pela Roblox Corporation.</p>
-    <small>© <span id="year"></span> Loja Escola da Bahia</small>
-  </footer>
-  <script src="products.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<header class="topo">
+  <a class="logo" href="#">LOJA <span>ESCOLA DA BAHIA</span></a>
+  <a class="navegacao" href="#pagamentos">Pagamentos</a>
+</header>
+<main>
+  <section class="destaque">
+    <span class="etiqueta">BEM-VINDO À LOJA</span>
+    <h1>Escolha suas<br><span>moedas</span></h1>
+    <p>Selecione a quantidade desejada e confira o valor total.</p>
+    <a class="botao-link" href="#pagamentos">IR PARA PAGAMENTOS</a>
+  </section>
+  <section class="painel" id="pagamentos">
+    <div class="identificacao">01 / PAGAMENTO <span></span></div>
+    <h2>Escolha a quantidade</h2>
+    <p class="texto-suave">Cada moeda custa <strong>R$ 1,00</strong>. Escolha de 1 a 150 moedas.</p>
+    <div class="seletor">
+      <button id="diminuir" class="botao-redondo" aria-label="Diminuir quantidade">−</button>
+      <div class="quantidade"><strong id="quantidade">1</strong><small>MOEDAS</small></div>
+      <button id="aumentar" class="botao-redondo" aria-label="Aumentar quantidade">+</button>
+    </div>
+    <input id="controle" type="range" min="1" max="150" value="1" aria-label="Quantidade de moedas">
+    <div class="limites"><span>1 moeda</span><span>150 moedas</span></div>
+    <div class="total"><span>VALOR TOTAL</span><strong id="total">R$ 1,00</strong></div>
+    <button id="continuar" class="botao-principal">CONTINUAR PARA O PIX <span>→</span></button>
+  </section>
+  <section class="painel" id="areaPix" hidden>
+    <div class="identificacao">02 / PAGAMENTO VIA PIX <span></span></div>
+    <h2>Finalize seu pedido</h2>
+    <p class="texto-suave">Faça a transferência do valor indicado pelo aplicativo do seu banco.</p>
+    <div class="resumo"><span id="resumoMoedas">1 moeda</span><strong id="resumoTotal">R$ 1,00</strong></div>
+    <label for="nome">Seu nome para identificar o pedido</label>
+    <input id="nome" class="campo" maxlength="60" placeholder="Digite seu nome">
+    <label>Chave PIX</label>
+    <div class="chave"><code id="chavePix">45fe2f5f-5017-4ee7-af5e-8eeae018dcab</code>
+      <button id="copiarPix" class="botao-secundario">COPIAR CHAVE PIX</button>
+      <small id="retorno" aria-live="polite"></small>
+    </div>
+    <p class="aviso">Depois de fazer o pagamento, toque no botão abaixo. Esta ação não confirma o recebimento do dinheiro.</p>
+    <button id="jaPaguei" class="botao-principal">JÁ FIZ O PIX</button>
+    <div id="situacao" class="situacao" role="status" hidden></div>
+  </section>
+  <footer>© Loja Escola da Bahia</footer>
+</main>
+<script src="funcionalidades.js"></script>
+</body></html>
